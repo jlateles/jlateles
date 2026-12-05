@@ -26,13 +26,13 @@
 - Pensamento Crítico
 - Trabalho em equipe
 &nbsp; 
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+<a href=""><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
 ### 🚀 O que estou estudando no momento:
 ![Postman](https://img.shields.io/badge/Postman-E95420?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
 ![API Testing](https://img.shields.io/badge/API%20Testing-9C0000?style=for-the-badge&logoColor=white)&nbsp;
-![Testes Manuais](https://img.shields.io/badge/Testes%20Manuais-000000?style=for-the-badge&logoColor=white)&nbsp;
-![Metodologias ágeis](https://img.shields.io/badge/Metodologias%20ágeis-2E3084?style=for-the-badge&logoColor=white)&nbsp;
-![Cypress](https://img.shields.io/badge/Cypress-38B2AC?style=for-the-badge&logo=cypress&logoColor=black)&nbsp;
+![Testes Automatizados](https://img.shields.io/badge/Testes%20Manuais-000000?style=for-the-badge&logoColor=white)&nbsp;
+
+
 ![QA mindset](https://img.shields.io/badge/QA%20mindset-83B81A?style=for-the-badge&logoColor=white)
 
 #### Ferramentas de trabalho:

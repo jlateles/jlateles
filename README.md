@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou a Júlia <img src="https://github.com/abdoachhoubi/abdoachhoubi/blob/main/gifs/Hi.gif" width="30"> </h1> <p align="center"> <b>Analista de Testes</b> • certificada ISTQB CTFL v4.0 </p> <p align="center"> <a href = "mailto:contato.juliatelesicm@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a> <a href="https://www.linkedin.com/in/jlateles/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> </p>
 
 
-## Sobre mim
+## Sobre mim 🔍
 
 Sou QA em uma plataforma de fretes e logística, onde garanto a qualidade de backend, frontend e painel administrativo em um domínio cheio de regras de negócio, cálculos e integrações. Na prática, eu:
 

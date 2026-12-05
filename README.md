@@ -15,7 +15,7 @@ Sou QA em uma plataforma de fretes e logística, onde garanto a qualidade de bac
 - Alinho requisitos e correções direto com devs e time de produto, sem deixar dúvida para depois
 
 
-🛠️ Ferramentas de trabalho 
+### 🛠️ Ferramentas de trabalho 
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)&nbsp;

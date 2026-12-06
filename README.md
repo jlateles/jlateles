@@ -3,16 +3,11 @@
 
 ## Sobre mim 🔍
 
-Sou QA em uma plataforma de fretes e logística, onde garanto a qualidade de backend, frontend e painel administrativo em um domínio cheio de regras de negócio, cálculos e integrações. Na prática, eu:
+Analista de QA com mais de 2 anos de experiência em testes de software, atuando do refinamento à homologação e produção. Analiso requisitos e regras de negócio para identificar riscos antes do desenvolvimento, estruturo cenários em BDD (Gherkin) e executo testes funcionais, exploratórios, E2E, de API e de interface em aplicações web e mobile (.apk e .ipa).
 
-- Analiso requisitos e regras de negócio para mapear cenários, riscos e casos de borda antes da execução
-- Crio e mantenho casos de teste e checklists no Qase, com rastreabilidade entre requisito, teste e resultado
-- Executo testes funcionais, exploratórios, de regressão, de interface e de usabilidade, validando também as correções antes da entrega
-- Testo APIs com Postman e Swagger: status codes, payloads, autenticação, cenários negativos e conferência das regras no retorno
-- Valido cálculos e regras de frete e preço, conferindo o comportamento do sistema contra a documentação da funcionalidade
-- Testo integrações com serviços externos, como transportadoras, em ambientes de homologação
-- Registro bugs claros e reproduzíveis, com passo a passo, evidência, resultado esperado vs. obtido e impacto
-- Alinho requisitos e correções direto com devs e time de produto, sem deixar dúvida para depois
+Tenho vivência em arquiteturas de microsserviços e APIs REST. Investigo falhas por meio de logs, Firebase e análise das integrações entre serviços, e documento bugs com evidências e contexto suficientes para acelerar a correção. Atuo em parceria com devs, PMs e demais QAs dentro do ciclo ágil, contribuindo para a qualidade das entregas desde o planejamento.
+
+Graduada em Análise e Desenvolvimento de Sistemas e certificada CTFL (ISTQB).
 
 
 ### 🛠️ Ferramentas de trabalho 
